@@ -1,0 +1,8 @@
+[package]
+name = "hka-thesis"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["HKA template contributors"]
+license = "MIT"
+description = "Unofficial Hochschule Karlsruhe thesis, report and expose template"
+compiler = "0.15.0"
