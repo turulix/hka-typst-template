@@ -1,7 +1,7 @@
 #import "translations.typ": labels
 
 #let default-logo(accent) = image(
-  bytes(read("../assets/hka-logo.svg").replace("#000000", accent.to-rgb().to-hex())),
+  bytes(read("../assets/hka-logo.svg").replace("#000000", accent.to-hex())),
   format: "svg",
   height: 32mm,
 )
